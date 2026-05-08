@@ -1,0 +1,80 @@
+﻿<Window x:Class="StudentsTimer.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Студенты и таймер" Height="750" Width="800">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" x:Name="tbNow"
+                   FontSize="16" FontWeight="Bold"
+                   Foreground="DarkBlue"
+                   HorizontalAlignment="Center" Margin="0,0,0,10"/>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,5">
+            <TextBlock Text="ФИО:" VerticalAlignment="Center" Width="60"/>
+            <TextBox x:Name="tbName" Width="180" Margin="0,0,10,0"/>
+
+            <TextBlock Text="Дедлайн:" VerticalAlignment="Center"/>
+            <DatePicker x:Name="dpDeadline" Margin="5,0,10,0"/>
+
+            <Button Content="Добавить студента" Width="150" Click="AddStudent_Click"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0,0,0,5">
+            <TextBlock Text="Специальность:" VerticalAlignment="Center" Width="100"/>
+            <ComboBox x:Name="cbSpecialty" Width="250">
+                <ComboBoxItem Content="Программирование"/>
+                <ComboBoxItem Content="Сетевое администрирование"/>
+                <ComboBoxItem Content="Информационная безопасность"/>
+                <ComboBoxItem Content="Дизайн"/>
+                <ComboBoxItem Content="Экономика"/>
+            </ComboBox>
+        </StackPanel>
+
+        <StackPanel Grid.Row="3" Orientation="Horizontal" Margin="0,5,0,5">
+            <TextBlock Text="Дата добавления:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+            <Calendar x:Name="calAdded"/>
+        </StackPanel>
+
+        <ListBox Grid.Row="4" x:Name="lbStudents" Margin="0,10,0,10"
+                 SelectionChanged="lbStudents_SelectionChanged"/>
+
+        <StackPanel Grid.Row="5" Orientation="Horizontal" Margin="0,0,0,10">
+            <TextBlock Text="Предмет:" VerticalAlignment="Center" Width="70"/>
+            <ComboBox x:Name="cbSubject" Width="180" Margin="0,0,10,0">
+                <ComboBoxItem Content="Математика"/>
+                <ComboBoxItem Content="Программирование"/>
+                <ComboBoxItem Content="История"/>
+                <ComboBoxItem Content="Физика"/>
+                <ComboBoxItem Content="Английский"/>
+            </ComboBox>
+
+            <TextBlock Text="Оценка:" VerticalAlignment="Center" Width="60"/>
+            <ComboBox x:Name="cbGrade" Width="60" Margin="0,0,10,0">
+                <ComboBoxItem Content="2"/>
+                <ComboBoxItem Content="3"/>
+                <ComboBoxItem Content="4"/>
+                <ComboBoxItem Content="5"/>
+            </ComboBox>
+            <Button Content="Выставить оценку" Width="150" Click="SetGrade_Click"/>
+        </StackPanel>
+
+        <Border Grid.Row="6" BorderBrush="Gray" BorderThickness="1"
+                Padding="10" Background="White">
+            <StackPanel>
+                <TextBlock Text="Обратный отсчёт до дедлайна выбранного студента:"
+                           FontWeight="Bold"/>
+                <TextBlock x:Name="tbCountdown" FontSize="18"
+                           Foreground="DarkRed" Margin="0,5,0,0"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

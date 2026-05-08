@@ -1,0 +1,15 @@
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr16_2_v8_Laptev\pr16_2_v8_Laptev\bin\Debug\pr16_2_v8_Laptev.exe.config
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr16_2_v8_Laptev\pr16_2_v8_Laptev\bin\Debug\pr16_2_v8_Laptev.exe
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr16_2_v8_Laptev\pr16_2_v8_Laptev\bin\Debug\pr16_2_v8_Laptev.pdb
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr16_2_v8_Laptev\pr16_2_v8_Laptev\obj\Debug\pr16_2_v8_Laptev.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr16_2_v8_Laptev\pr16_2_v8_Laptev\obj\Debug\MainWindow.baml
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr16_2_v8_Laptev\pr16_2_v8_Laptev\obj\Debug\MainWindow.g.cs
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr16_2_v8_Laptev\pr16_2_v8_Laptev\obj\Debug\App.g.cs
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr16_2_v8_Laptev\pr16_2_v8_Laptev\obj\Debug\pr16_2_v8_Laptev_MarkupCompile.cache
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr16_2_v8_Laptev\pr16_2_v8_Laptev\obj\Debug\pr16_2_v8_Laptev.g.resources
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr16_2_v8_Laptev\pr16_2_v8_Laptev\obj\Debug\pr16_2_v8_Laptev.Properties.Resources.resources
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr16_2_v8_Laptev\pr16_2_v8_Laptev\obj\Debug\pr16_2_v8_Laptev.csproj.GenerateResource.cache
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr16_2_v8_Laptev\pr16_2_v8_Laptev\obj\Debug\pr16_2_v8_Laptev.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr16_2_v8_Laptev\pr16_2_v8_Laptev\obj\Debug\pr16_2_v8_Laptev.exe
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr16_2_v8_Laptev\pr16_2_v8_Laptev\obj\Debug\pr16_2_v8_Laptev.pdb
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr16_2_v8_Laptev\pr16_2_v8_Laptev\obj\Debug\pr16_2_v8_Laptev.exe.config
